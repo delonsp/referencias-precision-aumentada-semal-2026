@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referencias - Medicina de Precision Aumentada</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2d1b4e 0%, #1e3a5f 50%, #0d7377 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            padding: 50px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2d1b4e;
+            font-size: 2rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            font-size: 1rem;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .event-info {
+            text-align: center;
+            color: #0d7377;
+            font-size: 0.9rem;
+            margin-top: -30px;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: #2d1b4e;
+            font-size: 1.3rem;
+            margin: 35px 0 20px 0;
+            padding-left: 15px;
+            border-left: 4px solid #0d7377;
+            font-weight: 600;
+        }
+
+        .reference {
+            background: #f7fafc;
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+            border-left: 4px solid #0d7377;
+            transition: all 0.3s ease;
+        }
+
+        .reference:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 15px rgba(13, 115, 119, 0.2);
+        }
+
+        .reference.highlighted {
+            background: linear-gradient(135deg, #f0e6ff 0%, #e6f7f7 100%);
+            border-left: 4px solid #2d1b4e;
+        }
+
+        .ref-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #2d1b4e 0%, #0d7377 100%);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-right: 12px;
+        }
+
+        .authors {
+            color: #2d3748;
+            font-weight: 600;
+            display: inline;
+        }
+
+        .title {
+            display: inline;
+        }
+
+        .title a {
+            color: #0d7377;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .title a:hover {
+            color: #2d1b4e;
+            text-decoration: underline;
+        }
+
+        .journal {
+            color: #2d1b4e;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        .identifiers {
+            margin-top: 8px;
+            font-size: 0.85rem;
+        }
+
+        .pmid, .doi, .arxiv, .nct {
+            display: inline-block;
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 3px 10px;
+            border-radius: 15px;
+            margin-right: 8px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .pmid a, .doi a, .arxiv a, .nct a {
+            color: #0d7377;
+            text-decoration: none;
+        }
+
+        .pmid a:hover, .doi a:hover, .arxiv a:hover, .nct a:hover {
+            text-decoration: underline;
+        }
+
+        .notes {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #e6f7f7;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #2d1b4e;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #a0aec0;
+            font-size: 0.85rem;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, #2d1b4e 0%, #0d7377 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .reference {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Referencias Bibliograficas</h1>
+        <p class="subtitle">Medicina de Precision Aumentada: Optimizando el Razonamiento Clinico con Asistentes Digitales</p>
+        <p class="event-info">SEMAL V Congreso Intercontinental | 27/02/2026 | Dr. Alain Dutra</p>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">8</div>
+                <div class="stat-label">Referencias</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">2</div>
+                <div class="stat-label">Estudios Real-World</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">2023-25</div>
+                <div class="stat-label">Periodo Principal</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">IA en Practica Clinica - Evidencia Real</h2>
+
+        <div class="reference highlighted">
+            <span class="ref-number">1</span>
+            <span class="authors">OpenAI & Penda Health. (2025).</span>
+            <span class="title"><a href="https://arxiv.org/abs/2507.16947" target="_blank"> AI-based Clinical Decision Support for Primary Care: A Real-World Study.</a></span>
+            <span class="journal"> arXiv.</span>
+            <div class="identifiers">
+                <span class="arxiv">arXiv: <a href="https://arxiv.org/abs/2507.16947" target="_blank">2507.16947</a></span>
+            </div>
+            <div class="notes">39.849 consultas en 15 clinicas de Kenia (ene-abr 2025). Reduccion 16% errores diagnosticos, 13% errores de tratamiento. Concepto de IA como "red de seguridad" del medico.</div>
+        </div>
+
+        <div class="reference highlighted">
+            <span class="ref-number">2</span>
+            <span class="authors">Thirunavukarasu AJ, et al. (2025).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/39875845/" target="_blank"> A systematic review of large language model (LLM) evaluations in clinical medicine.</a></span>
+            <span class="journal"> BMC Med Inform Decis Mak.</span> 25:89.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.1186/s12911-025-02954-4" target="_blank">10.1186/s12911-025-02954-4</a></span>
+            </div>
+            <div class="notes">Crecimiento de 1 a 557 publicaciones sobre LLMs en medicina (2019-2024). Revision sistematica del estado del arte.</div>
+        </div>
+
+        <div class="reference">
+            <span class="ref-number">3</span>
+            <span class="authors">Singhal K, et al. (2023).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/37438534/" target="_blank"> Large language models encode clinical knowledge.</a></span>
+            <span class="journal"> Nature.</span> 620(7972):172-180.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.1038/s41586-023-06291-2" target="_blank">10.1038/s41586-023-06291-2</a></span>
+            </div>
+            <div class="notes">Med-PaLM: primer LLM en alcanzar rendimiento de experto en preguntas medicas (USMLE).</div>
+        </div>
+
+        <h2 class="section-title">Intervenciones Multimodales en Longevidad</h2>
+
+        <div class="reference">
+            <span class="ref-number">4</span>
+            <span class="authors">Ngandu T, et al. (2015).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/25771249/" target="_blank"> A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER).</a></span>
+            <span class="journal"> The Lancet.</span> 385(9984):2255-63.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.1016/S0140-6736(15)60461-5" target="_blank">10.1016/S0140-6736(15)60461-5</a></span>
+            </div>
+            <div class="notes">Estudio FINGER original. Modelo de intervencion multidominio validado.</div>
+        </div>
+
+        <div class="reference">
+            <span class="ref-number">5</span>
+            <span class="authors">Kivipelto M, et al. (2020).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/32010923/" target="_blank"> Multidomain Interventions to Prevent Cognitive Impairment, Alzheimer's Disease, and Dementia: From FINGER to World-Wide FINGERS.</a></span>
+            <span class="journal"> J Prev Alzheimers Dis.</span> 7(1):29-36.
+            <div class="identifiers">
+                <span class="pmid">PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/32010923/" target="_blank">32010923</a></span>
+            </div>
+            <div class="notes">Expansion a 71 paises. Modelo de medicina de precision en prevencion.</div>
+        </div>
+
+        <h2 class="section-title">IA y Analisis de Datos Clinicos</h2>
+
+        <div class="reference">
+            <span class="ref-number">6</span>
+            <span class="authors">Rodriguez-Sanchez B, et al. (2024).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/39378756/" target="_blank"> Enhancing early detection of cognitive decline in the elderly: a comparative study utilizing large language models in clinical notes.</a></span>
+            <span class="journal"> eBioMedicine.</span> 108:105402.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.1016/j.ebiom.2024.105402" target="_blank">10.1016/j.ebiom.2024.105402</a></span>
+            </div>
+            <div class="notes">LLMs detectan signos sutiles en notas clinicas. Aplicacion practica de IA para identificar patrones.</div>
+        </div>
+
+        <div class="reference">
+            <span class="ref-number">7</span>
+            <span class="authors">Haraldsen I, et al. (2024).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/38298426/" target="_blank"> AI-Mind: Intelligent digital tools for screening of brain connectivity and dementia risk estimation.</a></span>
+            <span class="journal"> Front Neurorobot.</span> 17:1289406.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.3389/fnbot.2023.1289406" target="_blank">10.3389/fnbot.2023.1289406</a></span>
+            </div>
+        </div>
+
+        <div class="reference">
+            <span class="ref-number">8</span>
+            <span class="authors">Wang C, et al. (2024).</span>
+            <span class="title"><a href="https://pubmed.ncbi.nlm.nih.gov/38538616/" target="_blank"> A multimodal deep learning approach for the prediction of cognitive decline.</a></span>
+            <span class="journal"> Transl Psychiatry.</span> 14:156.
+            <div class="identifiers">
+                <span class="doi">DOI: <a href="https://doi.org/10.1038/s41398-024-02819-w" target="_blank">10.1038/s41398-024-02819-w</a></span>
+            </div>
+            <div class="notes">Integracion multimodal de datos para prediccion clinica.</div>
+        </div>
+
+        <div class="footer">
+            <p>Referencias para presentacion SEMAL V Congreso Intercontinental</p>
+            <p>Dr. Alain Dutra - Medicina Funcional y Antienvejecimiento</p>
+            <p style="margin-top: 10px; font-size: 0.75rem;">Ultima actualizacion: Enero 2026</p>
+        </div>
+    </div>
+</body>
+</html>
